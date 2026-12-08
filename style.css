@@ -198,43 +198,60 @@ img {
   min-width: 0;
 }
 
-.signup-form form._form_96 {
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
+/* ActiveCampaign injects ID-scoped styles after this stylesheet. */
+#anmeldung .signup-form form._form_96 {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0 !important;
   background: transparent !important;
-  font: 1rem/1.6 var(--font-body) !important;
+  color: #fff;
+  font: 1rem/1.6 var(--font-body);
 }
 
-.signup-form form._form_96 ._form-label,
-.signup-form form._form_96 ._form-thank-you {
-  color: #fff !important;
-  font: 600 1rem/1.6 var(--font-body) !important;
+#anmeldung .signup-form ._form_element { margin: 0; }
+#anmeldung .signup-form ._form_element:has(._field-wrapper) { margin-bottom: 1rem; }
+
+#anmeldung .signup-form form._form_96 ._form-label {
+  display: block;
+  margin: 0 0 .35rem;
+  color: #fff;
+  font: 600 1rem/1.6 var(--font-body);
 }
 
-.signup-form form._form_96 input:not([type="hidden"]) {
-  width: 100% !important;
+#anmeldung .signup-form form._form_96 ._form-thank-you {
+  color: #fff;
+  font: 600 1rem/1.6 var(--font-body);
+}
+
+#anmeldung .signup-form ._form_element input:not([type="hidden"]) {
+  display: block;
+  width: 100%;
   min-height: 2.9rem;
-  padding: .65rem .75rem !important;
-  border: 1px solid #d0c3cc !important;
-  border-radius: .4rem !important;
+  padding: .65rem .75rem;
+  border: 1px solid #d0c3cc;
+  border-radius: .4rem;
   color: var(--text) !important;
-  background: #fff !important;
-  font: 1rem/1.5 var(--font-body) !important;
+  background: #fff;
+  font: 1rem/1.5 var(--font-body);
 }
 
-.signup-form form._form_96 ._submit {
+#anmeldung .signup-form ._button-wrapper { margin: 0; }
+
+#anmeldung .signup-form form._form_96 ._submit {
   min-height: 3.25rem;
+  max-width: 100%;
+  margin: 0;
   padding: .78rem 1.35rem !important;
   border-radius: .55rem !important;
   background: var(--pink) !important;
   color: #fff !important;
-  font: 700 1rem/1.25 var(--font-heading) !important;
+  font: 700 1rem/1.25 var(--font-heading);
 }
 
-.signup-form form._form_96 ._submit:hover { background: var(--pink-dark) !important; }
+#anmeldung .signup-form ._submit:hover { background: var(--pink-dark) !important; }
 .signup-form .button[hidden] { display: none; }
 
 .privacy {
@@ -262,7 +279,7 @@ footer {
 
 @media (max-width: 30rem) {
   h1 { font-size: clamp(2rem, 9vw, 2.75rem); }
-  .button { width: 100%; }
+  .button, #anmeldung .signup-form form._form_96 ._submit { width: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {

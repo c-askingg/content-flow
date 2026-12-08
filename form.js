@@ -12,6 +12,8 @@ embed.addEventListener('load', () => {
   name.autocomplete = 'name';
   email.autocomplete = 'email';
   email.type = 'email';
+  name.removeAttribute('placeholder');
+  email.removeAttribute('placeholder');
   form.querySelector('label[for="fullname"]').textContent = 'Name';
   form.querySelector('label[for="email"]').textContent = 'E-Mail-Adresse';
   form.querySelector('[type="submit"]').textContent = 'Kostenlose Anleitung holen';
